@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="API health live returns live status" time="0.076969" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API health ready returns simulation mode in demo mode" time="0.005536" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API features endpoint returns feature configuration" time="0.004994" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API rides discovery filters demo rides" time="0.020662" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API demo login issues a valid demo session token" time="0.006667" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API route scenarios endpoint returns presets and zone coordinates" time="0.005790" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API route optimization executes constrained heuristic via HTTP" time="0.006408" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API trip share creation and retrieval in simulation mode" time="0.006972" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API booking workflow in simulation mode" time="0.005941" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API notifications system returns in-app notifications" time="0.002263" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API payment initiation and history in simulation mode" time="0.005523" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API driver verification workflow and admin oversight" time="0.011919" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API smart pickup recommendations returns verified corridor hubs" time="0.001870" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API multi-modal transit comparison calculates real travel modes" time="0.002452" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API AI commute assistant parses natural language query into filters" time="0.002769" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API peer chat messages workflow delivers in-trip communication" time="0.004723" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API personal analytics and user settings return personal metrics" time="0.012322" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API split fare calculation ensures exact mathematical invariant" time="0.002182" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API cancellation refund policy calculates refund tiers correctly" time="0.003046" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API SOS emergency system triggers and manages alerts" time="0.003789" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API email verification token lifecycle generates and verifies one-time tokens" time="0.006143" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API commuter wallet handles balances and credits idempotently" time="0.005994" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="API carbon accounting returns regional summary and trip estimates" time="0.003082" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="REG-01: Route optimization accepts UI driver/passengers payload format and resolves stop names" time="0.002505" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="REG-02: Booking enforces duplicate guard, double-cancellation seat guard, and driver rejection" time="0.014797" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="REG-03: Commute circle creation and membership toggle persist properly" time="0.003710" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="REG-04: Chat messages enforce strict bookingId isolation without demo- wildcard leakage" time="0.001999" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="REG-05: Admin verification accepts verified/rejected payloads and OpenAPI endpoint serves spec" time="0.009339" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\api.test.js"/>
+	<testcase name="E2E-01: Passenger ride discovery, AI scoring, and booking simulation workflow" time="0.122684" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-02: Driver multi-passenger route optimization with precedence and capacity constraints" time="0.001770" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-03: SOS Emergency lifecycle from distress trigger to admin resolution" time="0.011728" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-04: Multi-passenger split fare and cancellation refund accounting" time="0.000712" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-05: Wallet double-entry ledger fund addition and balance check" time="0.010631" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-06: Saved routes, favourite hubs, recurring ride publish, and booking timeline stages" time="0.014360" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="E2E-07: Admin overview authorization &amp; password change validation" time="0.006066" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\e2e.test.js"/>
+	<testcase name="creates a feasible route and reports passenger deviations" time="0.002147" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="rejects a passenger whose additional-time limit is exceeded" time="0.012987" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="rejects a route that exceeds vehicle capacity" time="0.000628" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="preserves confirmed passengers and applies arrival-time constraints" time="0.000490" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="rejects malformed or incomplete route matrices" time="0.000676" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="auto-generates matrices from coordinates and optimizes route" time="0.000715" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="correctly evaluates fairness indicator and cost allocation" time="0.000408" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\routePlanner.test.js"/>
+	<testcase name="SEC-AUTH-01: Malformed JWT token is safely handled" time="0.052561" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-RBAC-01: Passenger role is forbidden from accessing Admin SOS incidents (403)" time="0.008923" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-RBAC-02: Passenger role is forbidden from accessing Admin verification queue (403)" time="0.004677" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-RBAC-03: Admin role is authorized to view SOS incidents (200)" time="0.006543" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-HMAC-01: Razorpay payment signature verification succeeds for authentic payload" time="0.000962" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-HMAC-02: Razorpay payment signature verification rejects tampered signature" time="0.000664" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-HMAC-03: Fare receipt HMAC signature detects tampered transaction data" time="0.000713" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-REPLAY-01: Double-entry wallet prevents duplicate credit on replayed idempotency key" time="0.001864" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-TOKEN-01: Single-use email token invalidates after first consumption" time="0.001183" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-RATE-01: Rapid verification token generation is throttled by rate limit cooldown" time="0.000291" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<testcase name="SEC-INPUT-01: Negative wallet funds addition is rejected (400)" time="0.035159" classname="test" file="C:\Users\aayus\OneDrive\Desktop\codeing\car_pooling_ak\server\security.test.js"/>
+	<!-- tests 53 -->
+	<!-- suites 0 -->
+	<!-- pass 53 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 1538.0019 -->
+</testsuites>

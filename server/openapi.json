@@ -1,0 +1,177 @@
+{
+  "openapi": "3.0.3",
+  "info": {
+    "title": "CommuteX API",
+    "version": "2.0.0",
+    "description": "Enterprise Corridor Carpooling, Routing Heuristics, Identity Verification & Cost-Sharing Platform API."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:5000/api",
+      "description": "Local Development / Production Server"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "bearerFormat": "JWT"
+      }
+    }
+  },
+  "paths": {
+    "/health/live": {
+      "get": {
+        "summary": "Liveness Probe",
+        "responses": { "200": { "description": "API is alive" } }
+      }
+    },
+    "/health/ready": {
+      "get": {
+        "summary": "Readiness Probe",
+        "responses": { "200": { "description": "Database connectivity or simulation state" } }
+      }
+    },
+    "/auth/login": {
+      "post": {
+        "summary": "Authenticate user or establish demo session",
+        "responses": { "200": { "description": "Returns JWT token and user profile" } }
+      }
+    },
+    "/auth/me": {
+      "get": {
+        "summary": "Get current authenticated profile",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Current user profile" } }
+      }
+    },
+    "/rides": {
+      "get": {
+        "summary": "Search corridor rides with multi-filters and sorting",
+        "parameters": [
+          { "name": "from", "in": "query", "schema": { "type": "string" } },
+          { "name": "to", "in": "query", "schema": { "type": "string" } },
+          { "name": "date", "in": "query", "schema": { "type": "string" } },
+          { "name": "minSeats", "in": "query", "schema": { "type": "integer" } },
+          { "name": "maxFare", "in": "query", "schema": { "type": "number" } },
+          { "name": "vehicleType", "in": "query", "schema": { "type": "string" } },
+          { "name": "hasAC", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "womenOnly", "in": "query", "schema": { "type": "boolean" } },
+          { "name": "sort", "in": "query", "schema": { "type": "string" } }
+        ],
+        "responses": { "200": { "description": "List of matching rides" } }
+      },
+      "post": {
+        "summary": "Publish a new corridor ride offer",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "201": { "description": "Created ride" } }
+      }
+    },
+    "/routes/optimize": {
+      "post": {
+        "summary": "Execute O(n⁴) constrained best-feasible insertion routing heuristic",
+        "responses": { "200": { "description": "Optimized waypoint route with detours and fairness index" } }
+      }
+    },
+    "/routes/pickup-recommendations": {
+      "get": {
+        "summary": "Get verified public meeting spots along the corridor",
+        "parameters": [{ "name": "zone", "in": "query", "schema": { "type": "string" } }],
+        "responses": { "200": { "description": "List of verified meeting locations" } }
+      }
+    },
+    "/journeys/compare": {
+      "post": {
+        "summary": "Multi-modal journey comparison (Carpool vs Metro vs Bus vs Solo Cab)",
+        "responses": { "200": { "description": "Side-by-side time, cost, carbon breakdown" } }
+      }
+    },
+    "/ai/parse-query": {
+      "post": {
+        "summary": "Natural-language query parser converting speech/text into structured search filters",
+        "responses": { "200": { "description": "Extracted search parameters and conversational guidance" } }
+      }
+    },
+    "/messages/{bookingId}": {
+      "get": {
+        "summary": "Get chat message history for a confirmed or pending booking",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Conversation message stream" } }
+      }
+    },
+    "/messages": {
+      "post": {
+        "summary": "Send in-trip coordination message",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "201": { "description": "Sent message record" } }
+      }
+    },
+    "/analytics/personal": {
+      "get": {
+        "summary": "Retrieve user's personal commute analytics and green rewards badges",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Distance, expenditure, CO2 offset, and badges" } }
+      }
+    },
+    "/users/settings": {
+      "get": {
+        "summary": "Get user settings and privacy preferences",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Settings profile" } }
+      },
+      "patch": {
+        "summary": "Update user settings and privacy preferences",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Updated settings" } }
+      }
+    },
+    "/admin/metrics": {
+      "get": {
+        "summary": "Platform operations KPI metrics",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Aggregated user, ride, and environmental metrics" } }
+      }
+    },
+    "/admin/overview": {
+      "get": {
+        "summary": "Admin overview of users, rides, bookings, and financial settlement",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Platform overview lists" } }
+      }
+    },
+    "/auth/change-password": {
+      "post": {
+        "summary": "Change authenticated account password",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Password updated" } }
+      }
+    },
+    "/bookings/{id}/stage": {
+      "patch": {
+        "summary": "Advance booking trip timeline stage",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Updated booking timeline" } }
+      }
+    },
+    "/users/saved-routes": {
+      "get": {
+        "summary": "Get user saved routes and favourite pickup hubs",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Saved corridors and hubs" } }
+      },
+      "post": {
+        "summary": "Save a recurring corridor route",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "201": { "description": "Saved route added" } }
+      }
+    },
+    "/wallet/receipt/{txnId}": {
+      "get": {
+        "summary": "Retrieve HMAC-signed transaction receipt",
+        "security": [{ "bearerAuth": [] }],
+        "responses": { "200": { "description": "Verified transaction receipt" } }
+      }
+    }
+  }
+}
